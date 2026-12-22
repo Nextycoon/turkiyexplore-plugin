@@ -1,0 +1,16 @@
+{
+  "name": "turkiyexplore",
+  "version": "1.0.1",
+  "description": "Search Türkiye destinations, view province guides and draft illustrative itineraries.",
+  "author": {
+    "name": "Kush Dynasty Ltd"
+  },
+  "homepage": "https://turkiyexplore.com",
+  "repository": "https://github.com/Nextycoon/turkiyexplore-plugin",
+  "logo": "https://turkiyexplore.com/turkiyexplore-original.png",
+  "keywords": [
+    "travel",
+    "turkiye",
+    "mcp"
+  ]
+}
