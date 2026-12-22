@@ -27,3 +27,5 @@ Privacy: https://turkiyexplore.com/plugin/privacy
 Terms: https://turkiyexplore.com/plugin/terms
 
 Support: https://turkiyexplore.com/plugin/support
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=turkiyexplore&config=%7B%22url%22%3A%22https%3A%2F%2Fturkiyexplore.com%2Fapi%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
