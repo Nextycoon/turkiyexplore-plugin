@@ -1,10 +1,14 @@
 # TURKIYEXPLORE
 
-A read-only MCP plugin for searching Türkiye's public destination directory, viewing province guides and drafting illustrative itineraries.
+A read-only MCP plugin for searching Türkiye's public directory across sectors and economic activities, viewing province guides and drafting illustrative itineraries.
 
 ## Tools
 
 - `search_turkiye` searches the public directory.
+- `list_sectors` lists available sectors.
+- `get_sector_guide` retrieves a sector guide.
+- `list_industries` lists economic activities.
+- `get_industry` retrieves an economic activity.
 - `get_province` retrieves a curated province guide.
 - `draft_trip` creates an illustrative itinerary.
 
