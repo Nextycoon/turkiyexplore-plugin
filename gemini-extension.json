@@ -1,0 +1,10 @@
+{
+  "name": "turkiyexplore",
+  "version": "1.0.0",
+  "description": "Read-only Türkiye destination search, province guides and illustrative trip drafts.",
+  "mcpServers": {
+    "turkiyexplore": {
+      "httpUrl": "https://turkiyexplore.com/api/mcp"
+    }
+  }
+}
