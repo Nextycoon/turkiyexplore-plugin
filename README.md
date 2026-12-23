@@ -1,5 +1,7 @@
 # TURKIYEXPLORE
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-nextycoon-turkiyexplore-plugin-0be561e0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-nextycoon-turkiyexplore-plugin-0be561e0)
+
 A read-only MCP plugin for searching Türkiye's public destination directory, viewing province guides and drafting illustrative itineraries.
 
 ## Tools
