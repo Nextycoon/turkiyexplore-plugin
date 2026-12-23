@@ -1,7 +1,7 @@
 {
   "name": "turkiyexplore",
   "version": "1.0.1",
-  "description": "Search Türkiye destinations, view province guides and draft illustrative itineraries.",
+  "description": "Read-only Türkiye directory search, sector and economic activity guides, province guides and illustrative trip drafts.",
   "author": {
     "name": "Kush Dynasty Ltd"
   },
