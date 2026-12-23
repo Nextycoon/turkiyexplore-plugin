@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.Nextycoon/turkiyexplore",
+  "description": "Search Türkiye sectors and economic activities, read province guides, and draft trips.",
+  "title": "TURKIYEXPLORE",
+  "version": "1.0.2",
+  "websiteUrl": "https://turkiyexplore.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://turkiyexplore.com/api/mcp"
+    }
+  ]
+}
