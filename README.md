@@ -12,6 +12,17 @@ A read-only MCP plugin for searching Türkiye's public destination directory, vi
 
 The public Streamable HTTP endpoint is https://turkiyexplore.com/api/mcp. No authentication is required.
 
+## Gemini CLI and Qwen Code
+
+Install the repository as an extension from your terminal.
+
+```bash
+gemini extensions install https://github.com/Nextycoon/turkiyexplore-plugin
+qwen extensions install https://github.com/Nextycoon/turkiyexplore-plugin
+```
+
+Each extension connects to the public read-only MCP endpoint.
+
 ## Example prompts
 
 - Find destinations in Istanbul.
